@@ -1,6 +1,12 @@
 {
- "aggiornato": "2026-11-04",
+ "aggiornato": "2026-11-22",
  "giri": [
+  {
+   "id": "2026-11-22-novembre",
+   "data": "2026-11-22",
+   "titolo": "Tre venerdì di novembre",
+   "nota": "Le uscite del 6, 13 e 20 novembre, calibrate sul tuo resoconto del 22: meno del solito e più vicine al centro dei tuoi gusti (groove e bassi, R&B e soul, cantautorato morbido, live da studiare). Per ogni disco c'è <strong>un brano da cui partire</strong>, così puoi assaggiare senza impegnarti in un album intero. Se ne ascolti solo quattro: <strong>Blu DeTiger</strong>, <strong>George Michael dal vivo</strong>, <strong>Snoh Aalegra</strong>, <strong>Rex Orange County</strong>."
+  },
   {
    "id": "2026-11-04-uscite",
    "data": "2026-11-04",
@@ -11,7 +17,8 @@
    "data": "2026-11-04",
    "titolo": "Reference per la session",
    "nota": "I tre dischi che mi hai segnalato e i 49 brani della playlist di reference, nell'ordine della playlist. Le zone: <strong>club-pop e hyperpop</strong> · <strong>pop su ritmi UK garage</strong> · <strong>alt-pop elettronico scuro</strong> · <strong>R&B ed elettronica morbida</strong> · <strong>art-pop sperimentale</strong> · <strong>elettronica strumentale e texture</strong>. Nella scheda di ogni brano trovi la zona e cosa ascoltare.",
-   "raccolta": true
+   "raccolta": true,
+   "chiusa": true
   },
   {
    "data": "2026-10-25",
@@ -68,6 +75,276 @@
   }
  ],
  "uscite": [
+  {
+   "id": "20261106-blu-detiger",
+   "data": "2026-11-06",
+   "artista": "Blu DeTiger",
+   "titolo": "N.Y. Baby",
+   "tipo": "album",
+   "genere": "Funk-pop / disco",
+   "provenienza": "USA (New York)",
+   "label": "",
+   "fonte": "Official Charts, New Music Friday 6 nov · Clash · Guitar.com",
+   "crediti": "<strong>Produzione:</strong> Robin Hannibal (Rhye, Quadron) e Dan Edinberg, secondo l'annuncio di Clash · batteria del fratello Rex DeTiger · <strong>Brano da cui partire:</strong> «N.Y. Baby», il singolo (con Flavor Flav)",
+   "perche": "<strong>Bassista prima che cantante</strong>: «quasi tutti questi brani sono nati dalla linea di basso», racconta a Guitar.com. Disco-funk newyorkese costruito sul basso, senza un filo di malinconia (Clash). È la cosa più vicina che ho trovato ai bassi di Remi Wolf e al groove dei Jungle.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "giro": "2026-11-22-novembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/23/bd/5e23bde1-80d7-62a6-08fa-db5990d34fb5/075679557353.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/n-y-baby/6810805501",
+   "artistaUrl": "https://music.apple.com/it/artist/blu-detiger/1449334298"
+  },
+  {
+   "id": "20261106-george-michael",
+   "data": "2026-11-06",
+   "artista": "George Michael",
+   "titolo": "The Faith Tour",
+   "tipo": "live",
+   "genere": "Pop / soul dal vivo",
+   "provenienza": "UK (registrato a Parigi)",
+   "label": "Sony Music",
+   "fonte": "Official Charts, New Music Friday 6 nov · Official Charts (scheda dell'uscita) · Hot Press",
+   "crediti": "<strong>18 registrazioni inedite</strong> dai concerti del 30 e 31 maggio 1988 al Palais Omnisports de Paris-Bercy · mix di Chris Porter e David Austin · esce anche il film del concerto · <strong>Da cui partire:</strong> «Faith» e «Father Figure», per sentire cosa cambia dal vivo rispetto al disco (consiglio mio)",
+   "perche": "<strong>Il live come spettacolo da studiare</strong>, all'apice: il tour di <em>Faith</em> nel 1988, con la band al completo. In scaletta anche «One More Try», «Monkey», «Everything She Wants» e «I'm Your Man». Stesso filo dei live che hai segnato da studiare per gli arrangiamenti.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "pop",
+    "rnb"
+   ],
+   "giro": "2026-11-22-novembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/0c/8a/940c8ac1-82b5-368d-4585-6a3149d99643/196874120323.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/the-faith-tour/6801587846",
+   "artistaUrl": "https://music.apple.com/it/artist/george-michael/894337"
+  },
+  {
+   "id": "20261119-margherita-vicario",
+   "data": "2026-11-19",
+   "artista": "Margherita Vicario",
+   "titolo": "Un tripudio di pelle e di baci",
+   "tipo": "album",
+   "genere": "Cantautorato pop",
+   "provenienza": "Italia (Roma)",
+   "label": "",
+   "fonte": "Sorrisi, guida del 17 nov · Rolling Stone Italia · Domani · Open",
+   "crediti": "<strong>13 brani</strong> · anticipato da «Ho chiesto aiuto» · dal vivo l'8 febbraio a Roma (Auditorium Conciliazione) e il 10 febbraio a Milano (Teatro Arcimboldi) · <strong>Brano da cui partire:</strong> «Ho chiesto aiuto»",
+   "perche": "<strong>Il primo disco dopo il film <em>Gloria!</em></strong>, e il primo album dai tempi di <em>Bingo</em> (2021). Parla di rapporti che fanno male, paura di sbagliare, bisogno di chiedere aiuto e di lasciar andare. È nella tua mappa della scena italiana: l'album annunciato nel giro scorso, insieme al singolo «La persona che più mi odia».",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "italia",
+    "pop"
+   ],
+   "giro": "2026-11-22-novembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/c7/6a/00c76a38-a081-84b6-1714-c4cae0102599/26UM1IM41399.rgb.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/un-tripudio-di-pelle-e-di-baci/6829699904",
+   "artistaUrl": "https://music.apple.com/it/artist/margherita-vicario/314961136"
+  },
+  {
+   "id": "20261106-rex-orange-county",
+   "data": "2026-11-06",
+   "artista": "Rex Orange County",
+   "titolo": "Dream Fatigue",
+   "tipo": "album",
+   "genere": "Pop d'autore / soul",
+   "provenienza": "UK",
+   "label": "",
+   "fonte": "Official Charts, New Music Friday 6 nov · Clash · Spin",
+   "crediti": "<strong>Ospiti e collaboratori:</strong> Daniel Caesar, Mustafa, Brendan Yates (Turnstile), Dev Hynes (Blood Orange), dexter in the newsagent · <strong>Brano da cui partire:</strong> «Dream Fatigue», per Clash il più forte del disco",
+   "perche": "<strong>Per la prima volta apre la porta ai collaboratori</strong>, dopo anni da solo in cameretta (Spin). Resta il suo suono morbido e cantato, la zona intima di MARO, ma con più mani dentro: per Clash è un disco elevato dalla collaborazione. Una recensione trova la scrittura meno precisa della musica: se il primo brano non ti prende, lascia stare.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "pop",
+    "indie"
+   ],
+   "giro": "2026-11-22-novembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/80/be/c080be0b-c579-4dba-27a1-8ac82768e1f2/885288429602.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/dream-fatigue/6806315557?i=6806315987",
+   "artistaUrl": "https://music.apple.com/it/artist/rex-orange-county/1171059232"
+  },
+  {
+   "id": "20261113-snoh-aalegra",
+   "data": "2026-11-13",
+   "artista": "Snoh Aalegra",
+   "titolo": "Legendary Love",
+   "tipo": "album",
+   "genere": "R&B / quiet storm",
+   "provenienza": "Svezia / USA (Los Angeles)",
+   "label": "",
+   "fonte": "Official Charts, New Music Friday 13 nov · The Line of Best Fit (6/10) · The Phrasemaker",
+   "crediti": "<strong>13 brani</strong>, scritti e registrati in due anni e mezzo · <strong>Brano da cui partire:</strong> «Supernova», il più funk del disco",
+   "perche": "<strong>Il quarto disco, il primo dal 2021</strong>: R&B notturno alla quiet storm, tra devozione e rottura. Tra le uscite di queste settimane è la più vicina a Joyce Wrice e a Nao. Le recensioni sono divise: per The Line of Best Fit il meglio arriva quando esce dal retrò, e il funk di «Supernova» andava esplorato di più; per The Phrasemaker è groove dall'inizio alla fine.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "rnb"
+   ],
+   "giro": "2026-11-22-novembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/17/75/11177586-6ecd-6183-ef18-11252eb229ca/193436490245_LLAlbumCover.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/legendary-love/6819862096",
+   "artistaUrl": "https://music.apple.com/it/artist/snoh-aalegra/891968156"
+  },
+  {
+   "id": "20261113-leon-thomas",
+   "data": "2026-11-13",
+   "artista": "Leon Thomas",
+   "titolo": "TROPHY",
+   "tipo": "singolo",
+   "genere": "R&B",
+   "provenienza": "USA",
+   "label": "",
+   "fonte": "Official Charts, New Music Friday 13 nov · uDiscover Music · Ratings Game Music",
+   "crediti": "<strong>Produzione:</strong> Freaky Rob e D. Phelps",
+   "perche": "<strong>Il primo singolo dopo i Grammy di <em>MUTT</em></strong>, miglior album R&B. R&B lento con una produzione funk calda e strumenti veri: tre minuti per capire se il suo mondo fa per te.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "rnb"
+   ],
+   "giro": "2026-11-22-novembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/d7/9f/5dd79f00-1cb0-49b1-da3d-10a115bd6cd9/26UM1IM42395.rgb.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/trophy-single/6832698197",
+   "artistaUrl": "https://music.apple.com/it/artist/leon-thomas/267251475"
+  },
+  {
+   "id": "20261120-cosmo",
+   "data": "2026-11-20",
+   "artista": "Cosmo",
+   "titolo": "Il fiore del futuro",
+   "tipo": "album",
+   "genere": "Elettronica / pop",
+   "provenienza": "Italia (Ivrea)",
+   "label": "42Records / Columbia",
+   "fonte": "Sorrisi, guida del 17 nov · QdS · Lifestyleblog",
+   "crediti": "<strong>14 brani</strong>, tra cui «Sto da dio», «Ultrapop» e il dittico «Il futuro» · <strong>Brano da cui partire:</strong> «Desperado dell'amore», che apre il disco",
+   "perche": "<strong>Il disco gemello di <em>La fonte</em></strong>, uscito sette mesi fa: se quello era il giorno, più sentimentale e introverso, questo è la notte, più fisica ed estroversa. Cosmo è tra i nove della tua mappa della scena italiana.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "italia",
+    "elettronica"
+   ],
+   "giro": "2026-11-22-novembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/16/2b/04162b8d-e232-e495-2fce-24047343e385/196874801000.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/il-fiore-del-futuro/6830124814",
+   "artistaUrl": "https://music.apple.com/it/artist/cosmo/1100024880"
+  },
+  {
+   "id": "20261112-robyn",
+   "data": "2026-11-12",
+   "artista": "Robyn",
+   "titolo": "Tiny Desk Concert",
+   "tipo": "live",
+   "genere": "Pop dal vivo",
+   "provenienza": "Svezia (Stoccolma)",
+   "label": "NPR",
+   "fonte": "NPR Tiny Desk, 12 nov · JamBase · KUOW",
+   "crediti": "<strong>Scaletta:</strong> «Ever Again», «Light Up», «Show Me Love», «Sucker for Love» · <strong>Band:</strong> Markus Jagerstedt (piano), Povel Olsson (tastiere ed elettronica), Janne Manninen (basso), Nils Törnqvist (batteria), Taj Sapp e Melody English (cori)",
+   "perche": "<strong>Il suo primo Tiny Desk</strong>: trent'anni di pop elettronico smontati per una band, da «Show Me Love» (1995) ai brani di <em>Sexistential</em>. Da studiare: come un pop fatto di macchine regge con piano, basso e batteria. Se ti prende, il disco è <em>Sexistential</em> (marzo 2026, tra i più acclamati dell'anno).",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "pop",
+    "elettronica"
+   ],
+   "giro": "2026-11-22-novembre",
+   "artistaUrl": "https://music.apple.com/it/artist/robyn/535211"
+  },
+  {
+   "id": "20261120-john-martyn",
+   "data": "2026-11-20",
+   "artista": "John Martyn",
+   "titolo": "Live in London: The Camden Palace 1984",
+   "tipo": "live",
+   "genere": "Folk-jazz / chitarra dal vivo",
+   "provenienza": "UK (Scozia)",
+   "label": "Esoteric Recordings",
+   "fonte": "Official Charts, New Music Friday 20 nov · schede dei negozi (Esoteric Recordings)",
+   "crediti": "Registrato il 23 novembre 1984 al Camden Palace per la serie TV <em>Live In London</em>, nel tour di <em>Sapphire</em> · nuovo mix dai nastri multitraccia · due brani inediti: «Johnny Too Bad» e «Dealer/Outside In» · CD e Blu-ray",
+   "perche": "<strong>Una chicca da chitarrista</strong>: John Martyn è quello della chitarra acustica dentro l'eco (l'Echoplex), che diventa un tappeto ritmico tra folk, jazz e soul. Qui è la versione anni '80, con la band elettrica. Potrebbe non essere su Apple Music: è uscito su CD e Blu-ray.",
+   "top": false,
+   "chicca": true,
+   "tags": [
+    "jazz"
+   ],
+   "giro": "2026-11-22-novembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/26/0d/a1260d2c-fe55-10ad-d6fb-a848db9a548e/198830942789.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/live-in-london-the-camden-palace-1984/6823713303",
+   "artistaUrl": "https://music.apple.com/it/artist/john-martyn/84297"
+  },
+  {
+   "id": "20261113-mille",
+   "data": "2026-11-13",
+   "artista": "Mille",
+   "titolo": "Superclub",
+   "tipo": "singolo",
+   "genere": "Pop",
+   "provenienza": "Italia",
+   "label": "",
+   "fonte": "Sorrisi, guida del 17 nov",
+   "crediti": "Annuncia il concerto all'Alcatraz di Milano il 14 aprile 2027",
+   "perche": "<strong>Elisa Pucci</strong>, dalla lista degli emergenti del MI AMI 2026 che tieni d'occhio. Un singolo, per vedere a che punto è.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "italia",
+    "pop"
+   ],
+   "giro": "2026-11-22-novembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1e/fb/fc/1efbfc9f-5eba-413b-0bbf-3830e5e57ade/196874912140.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/superclub-single/6825265747",
+   "artistaUrl": "https://music.apple.com/it/artist/mille/135669653"
+  },
+  {
+   "id": "20261113-mura-masa",
+   "data": "2026-11-13",
+   "artista": "Mura Masa",
+   "titolo": "Nobody Can Know Me Like You Do",
+   "tipo": "singolo",
+   "genere": "Elettronica / pop",
+   "provenienza": "UK (Guernsey)",
+   "label": "",
+   "fonte": "Stereogum · Clash · Official Charts",
+   "crediti": "Scritto, cantato e prodotto da Mura Masa (dato di un solo sito, da verificare)",
+   "perche": "<strong>Il ritorno di un produttore</strong> che hai già nell'archivio (con Erika de Casier, con yeule). Stereogum sottolinea i cambi di ritmo e le rotture del beat; per Clash è pop che si diverte con l'imprevisto. Da sentire con l'orecchio da produttrice.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "elettronica",
+    "pop"
+   ],
+   "giro": "2026-11-22-novembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/72/22/2372222d-f0a0-1153-a13b-0f35d6267dba/cover.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/nobody-can-know-me-like-you-do-single/6825280866",
+   "artistaUrl": "https://music.apple.com/it/artist/mura-masa/876778612"
+  },
+  {
+   "id": "20261119-phoebe-bridgers",
+   "data": "2026-11-19",
+   "artista": "Phoebe Bridgers",
+   "titolo": "Anything",
+   "tipo": "singolo",
+   "genere": "Indie / cover",
+   "provenienza": "USA (Los Angeles)",
+   "label": "Dead Oceans",
+   "fonte": "Stereogum · The Line of Best Fit · Clash",
+   "crediti": "<strong>Produzione:</strong> Phoebe Bridgers con <strong>Jack Antonoff</strong>, Tony Berg ed Ethan Gruska · cover di «Anything» di Adrianne Lenker (dall'album <em>songs</em>, 2020), con un campione dell'originale",
+   "perche": "<strong>Jack Antonoff nei crediti</strong>: è nella tua lista dei produttori. È la sua cover di Natale di ogni anno, a scopo benefico. Rispetto all'originale, chitarra e voce, è molto più piena e prodotta: interessante proprio per questo, senti cosa aggiunge una produzione a un brano nudo.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "indie"
+   ],
+   "giro": "2026-11-22-novembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/3d/63/c83d6377-6c6b-049f-71b3-308580aa3aeb/70447.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/anything/6836585808",
+   "artistaUrl": "https://music.apple.com/it/artist/phoebe-bridgers/697833299"
+  },
   {
    "id": "20261030-moses-boyd",
    "data": "2026-10-30",

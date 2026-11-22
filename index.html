@@ -297,7 +297,10 @@ const ordina=list=>list.slice().sort((a,b)=>(a.ord!=null&&b.ord!=null)?a.ord-b.o
    - Dopo SEI settimane le non ascoltate scivolano in Archivio, tranne le top (scelta di Giorgia: niente arretrati che pesano). */
 const SEI=42;
 const giroRacc=g=>!!(g&&g.raccolta);
-const raccolte=()=>giriVeri().filter(giroRacc);
+/* cartellina chiusa (chiusa:true, dal 2026-11-22): esce dal faldone e sta in Archivio, sotto «Cartelline di lavoro».
+   Giorgia: la reference della session «rimasta in alto mi confonde». Niente si perde: basta togliere chiusa per riportarla su. */
+const raccolte=()=>giriVeri().filter(g=>giroRacc(g)&&!g.chiusa);
+const chiuse=()=>giriVeri().filter(g=>giroRacc(g)&&g.chiusa);
 const inRacc=u=>giroRacc(giroDi(u.giro));
 const arrivo=u=>{const g=giroDi(u.giro);return g?g.data:u.data;};
 const giorniDa=d=>Math.round((parseD(ymd())-parseD(d))/864e5);
@@ -385,8 +388,8 @@ function cartellina(g){
 function vRaccolta(k){
   const g=giroDi(k);if(!g){ui.racc=null;return vFaldone();}
   const list=ordina(delGiro(k));const left=list.filter(u=>!seg(u).ascoltata).length;const fatto=list.length-left;
-  return `<section class="flush"><button class="link" data-act="racc" data-k="">← Da ascoltare</button>
-    <div class="dh" style="padding-top:6px"><div class="cap">Cartellina</div><h1 style="margin-top:8px;font-size:34px">${esc(g.titolo||"")}</h1>
+  return `<section class="flush"><button class="link" data-act="racc" data-k="">← ${ui.tab==="archivio"?"Archivio":"Da ascoltare"}</button>
+    <div class="dh" style="padding-top:6px"><div class="cap">${g.chiusa?"Cartellina di lavoro":"Cartellina"}</div><h1 style="margin-top:8px;font-size:34px">${esc(g.titolo||"")}</h1>
     ${g.nota?`<div class="nota small" style="margin-top:14px">${safe(g.nota)}</div>`:""}
     <div class="prog"><i style="width:${list.length?Math.round(fatto/list.length*100):0}%"></i></div>
     <div class="progl"><span><b>${left}</b> da ascoltare</span><span>${fatto} ascoltati</span></div></div></section>
@@ -438,7 +441,9 @@ function filtra(){
   }).sort((a,b)=>b.data.localeCompare(a.data));
 }
 function vArchivio(){
+  if(ui.racc)return vRaccolta(ui.racc);
   const list=filtra();
+  const ch=!ui.q&&ui.ft!=="archivio"?chiuse():[];
   const groups=[];let cur=null;
   for(const u of list){const k=u.data.slice(0,7);if(!cur||cur.k!==k){cur={k,items:[]};groups.push(cur);}cur.items.push(u);}
   return `<section class="flush"><h1 style="margin-top:18px">Archivio</h1>
@@ -446,6 +451,7 @@ function vArchivio(){
     <div class="chips scroll">${FS.map(([k,l])=>`<button class="chip${ui.fs===k?" on":""}" data-act="fs" data-k="${k}">${l}</button>`).join("")}</div>
     <div class="chips scroll">${FT.map(([k,l])=>`<button class="chip${ui.ft===k?" on":""}" data-act="ft" data-k="${k}">${l}</button>`).join("")}</div>
     <p class="count">${list.length} ${list.length===1?"uscita":"uscite"}${ui.ft!=="archivio"&&!ui.q?" · l'archivio di maggio–giugno ha un filtro suo":""}</p></section>
+    ${ch.length?`<section class="flush" style="padding-top:0"><div class="mhead"><b>Cartelline di lavoro</b><span>${ch.length}</span></div>${ch.map(cartellina).join("")}</section>`:""}
     <section class="flush" style="padding-top:0">${groups.length?groups.map(g=>{const d=parseD(g.k+"-01");
       return `<div class="mhead"><b>${MESI[d.getMonth()]} ${d.getFullYear()}</b><span>${g.items.length}</span></div><div>${g.items.map(rowItem).join("")}</div>`;}).join(""):`<p class="empty">Niente con questi filtri.</p>`}</section>`;
 }
@@ -630,7 +636,7 @@ document.addEventListener("click",e=>{
   const act=t.dataset.act;
   if(act==="play")return; /* il link apre Musica da solo */
   const u=byId.get(ui.open);
-  if(act==="tab"){if(ui.tab==="novita"&&t.dataset.t==="novita")ui.racc=null;ui.tab=t.dataset.t;saveLS("tab",ui.tab);render();window.scrollTo(0,0);}
+  if(act==="tab"){ui.racc=null;ui.tab=t.dataset.t;saveLS("tab",ui.tab);render();window.scrollTo(0,0);}
   else if(act==="open")openSheet(t.dataset.id);
   else if(act==="close")$("#dlg").close();
   else if(act==="racc"){ui.racc=t.dataset.k||null;render();window.scrollTo(0,0);}
@@ -650,7 +656,7 @@ document.addEventListener("input",e=>{if(e.target.id==="q"){ui.q=e.target.value;
 
 /* ===== avvio e aggiornamenti ===== */
 /* versione dell'app: tenerla uguale a VERSION in sw.js */
-const APP_V="v6";
+const APP_V="v7";
 let firma="",ultimoControllo=null;
 const firmaDi=(a,b)=>[a.aggiornato,(a.uscite||[]).length,(a.giri||[]).map(g=>g.id||g.data).join(","),b.aggiornato].join("|");
 /* Le uscite si ricaricano all'avvio, ogni volta che torni nell'app e ogni 10 minuti (iPhone "risveglia" l'app senza riaprirla:
