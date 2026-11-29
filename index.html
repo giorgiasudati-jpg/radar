@@ -656,7 +656,7 @@ document.addEventListener("input",e=>{if(e.target.id==="q"){ui.q=e.target.value;
 
 /* ===== avvio e aggiornamenti ===== */
 /* versione dell'app: tenerla uguale a VERSION in sw.js */
-const APP_V="v8";
+const APP_V="v10";
 let firma="",ultimoControllo=null;
 const firmaDi=(a,b)=>[a.aggiornato,(a.uscite||[]).length,(a.giri||[]).map(g=>g.id||g.data).join(","),b.aggiornato].join("|");
 /* Le uscite si ricaricano all'avvio, ogni volta che torni nell'app e ogni 10 minuti (iPhone "risveglia" l'app senza riaprirla:

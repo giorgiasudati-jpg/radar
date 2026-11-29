@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-22",
+ "aggiornato": "2026-11-26",
  "riferimenti": [
   {
    "titolo": "JOSS",
@@ -8,7 +8,7 @@
   },
   {
    "titolo": "Produttrice",
-   "sotto": "Produzione contemporanea elettronica/pop ibrida.",
+   "sotto": "Produzione contemporanea elettronica/pop ibrida, e club pop (la zona che produci di più: vedi «Club pop» in Cosa cerco per te).",
    "nomi": "Jack Garratt · Mike Sabath · Fred Again"
   },
   {
@@ -98,6 +98,33 @@
     [
      "Italia",
      "Rareș (il tuo riferimento italiano, amato anche dal vivo) · Amanda Roberts"
+    ]
+   ]
+  },
+  {
+   "titolo": "Club pop",
+   "tipo": "zona nuova · da studiare",
+   "sotto": "Dal 26 novembre 2026: produci molte cose così e vuoi conoscere la zona a fondo. Cercata a ogni giro, sempre con i crediti: chi ha prodotto cosa, e un dettaglio di produzione da portarti in studio.",
+   "righe": [
+    [
+     "Il giro di Detour",
+     "Kim Petras · Frost Children · Margo XS (anche nel duo deBasement) · Nightfeelings · Porches · Desire e Johnny Jewel"
+    ],
+    [
+     "Produttori",
+     "A.G. Cook · Finn Keane (easyFun) · Danny L Harle (Caroline Polachek, Dua Lipa) · Sega Bodega (Shygirl) · Ninajirachi"
+    ],
+    [
+     "Artisti",
+     "Shygirl · Slayyyter · Magdalena Bay · Oklou · Dorian Electra · Tinashe, più Charli XCX e Caroline Polachek già tra gli artisti prioritari"
+    ],
+    [
+     "Etichette",
+     "BunHead (Kim Petras) · True Panther (Frost Children) · Nuxxe (Shygirl, Sega Bodega) · Italians Do It Better (Desire, Chromatics)"
+    ],
+    [
+     "Le radici, da studiare",
+     "Electroclash dei primi 2000 (Peaches, Fischerspooner, Miss Kittin & The Hacker) · bloghouse 2006–2009 (Justice e Uffie su Ed Banger, MSTRKRFT, Boys Noize) · PC Music 2013–2023 (A.G. Cook, SOPHIE, Hannah Diamond)"
     ]
    ]
   },
@@ -300,6 +327,25 @@
       [
        "Italia",
        "https://open.spotify.com/playlist/37i9dQZF1DX9tPFwDMOaN1"
+      ]
+     ]
+    },
+    {
+     "nome": "The FADER · Dazed · Mixmag",
+     "tipo": "Club pop",
+     "nota": "Club pop, hyperpop ed elettronica: uscite, video e ritratti dei produttori (Dazed in particolare).",
+     "link": [
+      [
+       "The FADER",
+       "https://www.thefader.com/"
+      ],
+      [
+       "Dazed Music",
+       "https://www.dazeddigital.com/music"
+      ],
+      [
+       "Mixmag",
+       "https://mixmag.net/"
       ]
      ]
     }

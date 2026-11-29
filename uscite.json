@@ -1,6 +1,12 @@
 {
- "aggiornato": "2026-11-22",
+ "aggiornato": "2026-11-29",
  "giri": [
+  {
+   "id": "2026-11-29-club-pop",
+   "data": "2026-11-29",
+   "titolo": "Fine novembre e la zona club pop",
+   "nota": "La settimana del 23–27 novembre (poche uscite, molto Black Friday) e il primo nucleo della <strong>zona club pop</strong>, con i crediti e un dettaglio da portarti in studio. Per ogni disco c'è un brano da cui partire. Se ne ascolti solo tre: <strong>D'Angelo</strong>, <strong>Prince dal vivo</strong>, <strong>Frost Children</strong>."
+  },
   {
    "id": "2026-11-22-novembre",
    "data": "2026-11-22",
@@ -75,6 +81,233 @@
   }
  ],
  "uscite": [
+  {
+   "id": "20261123-dangelo-slingbaum",
+   "data": "2026-11-23",
+   "artista": "D'Angelo & Slingbaum",
+   "titolo": "Kamikazi",
+   "tipo": "singolo",
+   "genere": "Funk / soul",
+   "provenienza": "USA",
+   "label": "RCA",
+   "fonte": "Stereogum · SoulBounce · Apple Music",
+   "crediti": "<strong>Produzione:</strong> Slingbaum e Ben Kane (Stereogum) · con Yussef Dayes e James Gadson, due batteristi (i ruoli per strumento sono nei crediti ufficiali, che non ho potuto leggere) · cori di Nick Hakim, Jermaine Holmes, keiyaA, June McDoom e un coro di Baltimora · <strong>Brano da cui partire:</strong> è lui, 4 minuti e 23 secondi",
+   "perche": "Il <strong>primo singolo postumo di D'Angelo</strong>, morto nell'ottobre 2025: l'aveva finito e approvato nel novembre 2024, «dopo centinaia di ore di sessioni» (Stereogum). È nato per <em>GTA VI</em>, dove è passato prima sulla radio Worldwide FM di Gilles Peterson. Secondo SoulBounce tutto parte da <strong>una linea di basso</strong>, con la chitarra ritmica che le va dietro a colorare: il clima di <em>Black Messiah</em>, ma un passo più in là. Il revival Soulquarians alla fonte.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "rnb"
+   ],
+   "giro": "2026-11-29-club-pop",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/ca/84/08ca8441-7f50-6a5e-24e8-a3eb646ca763/196874510094.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/kamikazi-single/6836458165",
+   "artistaUrl": "https://music.apple.com/it/artist/dangelo/640286"
+  },
+  {
+   "id": "20261127-prince",
+   "data": "2026-11-27",
+   "artista": "Prince",
+   "titolo": "3121 Las Vegas Live",
+   "tipo": "live",
+   "genere": "Funk / soul dal vivo",
+   "provenienza": "USA",
+   "label": "NPG Records",
+   "fonte": "MusicRadar · The Music Universe · Apple Music",
+   "crediti": "Registrato a Las Vegas nel 2007, nella residency al Club 3121 per l'album <em>3121</em> · 21 brani, più di due ore · <strong>Brano da cui partire:</strong> «Black Sweat»: nel teaser Prince ci aggiunge «serious slap», basso slap pesante (MusicRadar). Poi «Musicology / Prince And The Band», 11 minuti",
+   "perche": "Il focus sugli arrangiamenti live portato all'estremo: la stessa band passa da «Purple Rain» (9 minuti) a «I Never Loved a Man» di Aretha, «Play That Funky Music», «Pass the Peas» e un medley tra «Somewhere Over the Rainbow» e «Nine Million Bicycles». Una lezione su come si allunga, si accorcia e si cuce una scaletta. Uscito per il Record Store Day del Black Friday su vinile e CD, ma è anche in streaming. In arrivo: il film del concerto (nei cinema di USA e Canada dal 3 dicembre) e il <strong>3121 Expanded Edition</strong> l'11 dicembre, con dieci inediti dal Vault.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "rnb",
+    "pop"
+   ],
+   "giro": "2026-11-29-club-pop",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e4/af/b2/e4afb217-2312-152c-81d7-32e265bae08f/196874836385.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/3121-las-vegas-live/6836528536",
+   "artistaUrl": "https://music.apple.com/it/artist/prince/155814"
+  },
+  {
+   "id": "20260710-frost-children",
+   "data": "2026-07-10",
+   "artista": "Frost Children",
+   "titolo": "Tweaker Poem",
+   "tipo": "ep",
+   "genere": "Club pop / EDM",
+   "provenienza": "USA (New York)",
+   "label": "RCA",
+   "fonte": "The FADER (intervista) · Consequence · The Line of Best Fit",
+   "crediti": "<strong>Produzione:</strong> loro due, i fratelli Angel e Lulu Prost: «è completamente prodotto e scritto da noi» (The FADER) · <strong>Brano da cui partire:</strong> «Satellites», il primo singolo",
+   "perche": "<strong>Zona club pop · il giro di Detour.</strong> Sono i produttori chiave di <em>Detour</em> di Kim Petras: hanno lavorato alla title track d'apertura e a «I Like Ur Look» (The FADER). Questo EP l'hanno fatto in 24 ore a Tokyo, appena atterrati il 1° gennaio dopo un DJ set con The Dare: sei brani scritti dopo un'esperienza con uno stalker. <strong>Da portarti in studio:</strong> il metodo. Fanno beat insieme ogni giorno, e il limite delle 24 ore obbliga a decidere in fretta. E dicono che «la nostra produzione è un feat a sé»: il suono è una firma quanto la voce.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "elettronica",
+    "pop"
+   ],
+   "giro": "2026-11-29-club-pop",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/60/ee/b760ee25-7ad4-bb7c-5538-895fe93c29c8/196874439814.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/satellites/6778593156?i=6778593157",
+   "artistaUrl": "https://music.apple.com/it/artist/frost-children/1505504789"
+  },
+  {
+   "id": "20261126-priya-ragu",
+   "data": "2026-11-26",
+   "artista": "Priya Ragu",
+   "titolo": "Madras",
+   "tipo": "album",
+   "genere": "Alt-soul / pop tamil",
+   "provenienza": "Svizzera (Zurigo), radici tamil",
+   "label": "AWAL",
+   "fonte": "NPR New Music Friday 27 nov · Clash",
+   "crediti": "<strong>Produzione:</strong> il fratello Japhna Gold, unico produttore e coautore (Clash) · scritto tra Zurigo, Goa, Mumbai, Kerala e Chennai, registrato a Chennai · archi suonati da un'orchestra e un coro di bambini · <strong>Brano da cui partire:</strong> «Madras», che Clash chiama «un microcosmo del disco»",
+   "perche": "Una delle tre scelte di NPR per il 27 novembre. Svizzera di famiglia tamil, unisce i colori della musica tamil a un soul alternativo («alt-soul palette», Clash). Il debutto <em>Santhosam</em> (2023) aveva preso 84 su Metacritic. Ti porta lontano dal solito, ma resta pop cantato e caldo, con un fratello produttore che firma tutto.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "rnb",
+    "pop"
+   ],
+   "giro": "2026-11-29-club-pop",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/50/c6/a950c6d0-ead4-9ec1-9c52-3fdbd6a77c12/885288282238.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/madras/6826410422",
+   "artistaUrl": "https://music.apple.com/it/artist/priya-ragu/300551102"
+  },
+  {
+   "id": "20261120-gracie-abrams",
+   "data": "2026-11-20",
+   "artista": "Gracie Abrams",
+   "titolo": "Daughter from Hell (Deluxe)",
+   "tipo": "album",
+   "genere": "Pop cantautorale",
+   "provenienza": "USA",
+   "label": "Interscope",
+   "fonte": "Rolling Stone · Nylon · Apple Music",
+   "crediti": "<strong>Produzione:</strong> l'album è scritto e prodotto da Gracie con Aaron Dessner; per i brani nuovi i crediti non li ho trovati · cinque brani in più: «Here You Come, There You Go» (già nel radar), «Lost in It», «Crazy Girl» (prima solo su vinile), «Love Letter» e «Out of Nowhere» (prima solo in download) · <strong>Brano da cui partire:</strong> «Lost in It», l'unico mai uscito prima",
+   "perche": "Se la produzione di Aaron Dessner ti ha presa, qui ci sono cinque brani in più, tutti finalmente in streaming. È uscita il 20 novembre e nel giro scorso me l'ero persa.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "pop",
+    "indie"
+   ],
+   "giro": "2026-11-29-club-pop",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/d4/d3/10d4d3c1-1832-f04c-5883-39fe81ed21fa/26UM1IM32920.rgb.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/lost-in-it/6827357170?i=6827357439",
+   "artistaUrl": "https://music.apple.com/it/artist/gracie-abrams/1450554836"
+  },
+  {
+   "id": "20261127-jorja-smith",
+   "data": "2026-11-27",
+   "artista": "Jorja Smith",
+   "titolo": "What Are The Odds (The Afterparty)",
+   "tipo": "album",
+   "genere": "R&B UK / club (grime, UK funky)",
+   "provenienza": "UK (Walsall)",
+   "label": "FAMM",
+   "fonte": "Radaar · Apple Music",
+   "crediti": "<strong>Album originale:</strong> prodotto da P2J (21 agosto) · <strong>Brani nuovi:</strong> «What's Done Is Done» in versione grime con Nadia Rose, JME e D Double E, «I Lied, You Lied» in versione UK funky con Katy B e Malika, «Alive» rifatta da KILIMANJARO e «Dancing» unplugged (i remixer non sono indicati) · <strong>Brano da cui partire:</strong> «I Lied, You Lied (The Funky Remix)»",
+   "perche": "L'album di agosto (già nel radar) era il suo tuffo nella dance, nella house e nel garage. Questa «afterparty» porta tre brani dentro tre generi del club inglese. <strong>Da portarti in studio:</strong> lo stesso brano in due versioni. Metti in fila «I Lied, You Lied» originale (traccia 7) e la versione funky (disco 2, traccia 2): ascolta cosa cambia in batteria e basso mentre la voce resta quella. Katy B è una delle voci della scena UK funky e garage di inizio anni 2010.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "rnb",
+    "elettronica"
+   ],
+   "giro": "2026-11-29-club-pop",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/d8/2a/d7d82ace-6fb4-9f5c-79db-20802375bf51/711641280330.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/i-lied-you-lied-feat-katy-b-malika-the-funky-remix/6835493842?i=6835494103",
+   "artistaUrl": "https://music.apple.com/it/artist/jorja-smith/1088331223"
+  },
+  {
+   "id": "20260327-slayyyter",
+   "data": "2026-03-27",
+   "artista": "Slayyyter",
+   "titolo": "WOR$T GIRL IN AMERICA",
+   "tipo": "album",
+   "genere": "Club pop / electroclash",
+   "provenienza": "USA (St. Louis)",
+   "label": "Columbia",
+   "fonte": "Wikipedia · The FADER · Clash",
+   "crediti": "<strong>Produzione:</strong> Austin Corona e Wyatt Bernard (per esempio «BEAT UP CHANEL$»), Valley Girl («DANCE...»), poi Yakob, Owen Jackson e Hamish · <strong>Brano da cui partire:</strong> «DANCE...», il brano d'apertura",
+   "perche": "<strong>Zona club pop.</strong> Secondo Wikipedia, Pitchfork gli ha dato Best New Music: un disco che «sterza forte verso l'antagonismo del club». In studio ha voluto solo lei e i produttori, senza altri autori nella stanza. Tra le referenze cita <em>The Fame</em> di Lady Gaga e le produzioni di Space Cowboy: siamo vicini alle radici electroclash. <strong>Da portarti in studio:</strong> la voce distorta e trattata come uno strumento in più brani, fino all'Auto-Tune robotico di «BRITTANY MURPHY.». Il 4 dicembre esce il disco «fratello», <em>wor$t man in america</em>: nove brani che rovesciano o allargano questi.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "elettronica",
+    "pop"
+   ],
+   "giro": "2026-11-29-club-pop",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/41/d8/e741d8f3-f8db-d401-5d93-fdfd69d8f17e/196873835891.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/dance/1867530577?i=1867531306",
+   "artistaUrl": "https://music.apple.com/it/artist/slayyyter/1424342162"
+  },
+  {
+   "id": "20260717-debasement",
+   "data": "2026-07-17",
+   "artista": "deBasement",
+   "titolo": "HARDBODY",
+   "tipo": "ep",
+   "genere": "Club / electro",
+   "provenienza": "USA",
+   "label": "In Real Life Music",
+   "fonte": "Album of the Year · Apple Music",
+   "crediti": "<strong>Chi sono:</strong> il duo di Margo XS (DJ e produttrice, tra i produttori di <em>Detour</em>) e Alli Logout (la voce degli Special Interest) · ospiti Nikki Nair, DJ ADHD e Miss Bashful · <strong>Brano da cui partire:</strong> «AFTERMARKET BASS» (con Nikki Nair)",
+   "perche": "<strong>Zona club pop · il giro di Detour.</strong> Il lato da club di Margo XS: sette brani in 23 minuti. Recensioni non ne ho trovate, quindi è la scommessa del giro. Il brano da cui partire l'ho scelto per il titolo: è il più probabile tra i suoi per un basso in primo piano. <strong>Da portarti in studio:</strong> ascolta se a fare da gancio è il basso o la voce.",
+   "top": false,
+   "chicca": true,
+   "tags": [
+    "elettronica"
+   ],
+   "giro": "2026-11-29-club-pop",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/03/bd/4a03bdc1-18b8-118d-b5c1-740d69b2617b/820233872126.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/aftermarket-bass-feat-nikki-nair/6784636126?i=6784636455",
+   "artistaUrl": "https://music.apple.com/it/artist/debasement/1759285322"
+  },
+  {
+   "id": "20261113-desire",
+   "data": "2026-11-13",
+   "artista": "Desire",
+   "titolo": "Deep End",
+   "tipo": "singolo",
+   "genere": "Synth-pop noir / italo",
+   "provenienza": "Canada (Montréal)",
+   "label": "Italians Do It Better",
+   "fonte": "The Line of Best Fit · Clash",
+   "crediti": "<strong>Il duo:</strong> Megan Louise (voce, e presidente dell'etichetta) e Johnny Jewel (produzione; anche nei Chromatics e in «Like a Cherry» su <em>Detour</em>) · <strong>Brano da cui partire:</strong> è lui. Se ti prende, «Summer Skin» (giugno) e «Just Another Love Song» (settembre), gli altri singoli del prossimo album <em>Physical</em>, ancora senza data",
+   "perche": "<strong>Zona club pop · le etichette.</strong> Italians Do It Better è il suono di <em>Drive</em> (2011): «Under Your Spell» dei Desire era nella colonna sonora. Qui «synth pesanti e sferraglianti» (The Line of Best Fit) per un brano su insonnia, ossessione e paranoia, con un video noir girato a Los Angeles. <strong>Da portarti in studio:</strong> la scuola Johnny Jewel, dove il club suona come una colonna sonora.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "elettronica",
+    "pop"
+   ],
+   "giro": "2026-11-29-club-pop",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/02/cd/f1/02cdf13a-597d-68c6-f112-eb1907bd358b/436.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/deep-end-single/6825460560",
+   "artistaUrl": "https://music.apple.com/it/artist/desire/65513031"
+  },
+  {
+   "id": "20261127-bjork",
+   "data": "2026-11-27",
+   "artista": "Björk",
+   "titolo": "Björk Orkestral with the Hamrahlíð Choir",
+   "tipo": "live",
+   "genere": "Art pop corale dal vivo",
+   "provenienza": "Islanda",
+   "label": "One Little Independent",
+   "fonte": "The FADER · Treble · Apple Music",
+   "crediti": "Registrato il 24 ottobre 2021 all'Harpa di Reykjavík, in uno dei quattro concerti Orkestral · il coro Hamrahlíð è diretto dalla fondatrice Þorgerður Ingólfsdóttir · <strong>Brano da cui partire:</strong> «Where Is the Line», da <em>Medúlla</em>, l'album fatto quasi solo di voci",
+   "perche": "Per il focus sugli arrangiamenti live: canzoni nate per l'elettronica e per altri strumenti, rifatte con un coro e arrangiamenti spogliati. Molto <em>Medúlla</em>, più «Hidden Place», «Unravel», «Cosmogony» e «New World». Björk dice che le prove in pandemia le sono servite a capire «come bilanciare voci ed elettronica dal vivo». Il ricavato dei concerti è andato a Kvennaathvarfið, un centro antiviolenza islandese.",
+   "top": false,
+   "chicca": true,
+   "tags": [
+    "pop"
+   ],
+   "giro": "2026-11-29-club-pop",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/1b/ff/d21bff05-a37a-96fb-3f4d-13de086c4683/5016958110734.png/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/bj%C3%B6rk-orkestral-with-the-hamrahl%C3%AD%C3%B0-choir-live-at/6833893635",
+   "artistaUrl": "https://music.apple.com/it/artist/bj%C3%B6rk/295015"
+  },
   {
    "id": "20261106-blu-detiger",
    "data": "2026-11-06",
