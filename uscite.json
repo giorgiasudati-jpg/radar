@@ -1,6 +1,12 @@
 {
- "aggiornato": "2026-11-29",
+ "aggiornato": "2026-12-06",
  "giri": [
+  {
+   "id": "2026-12-06-dicembre",
+   "data": "2026-12-06",
+   "titolo": "Primo venerdì di dicembre e due recuperi dalle liste dell'anno",
+   "nota": "Settimana povera (molti dischi di Natale): le uscite del 4 dicembre, un singolo del 20 novembre che era sfuggito, e tre dischi del 2026 mai entrati in RADAR che ora stanno nelle prime liste di fine anno, uno dei quali prodotto da Aaron Dessner. Per ogni disco c'è un brano da cui partire. Se ne ascolti solo tre: <strong>Justice con Michael McDonald</strong>, <strong>Arima Ederra</strong>, <strong>Slayyyter</strong>.<br>In arrivo: l'11 dicembre la colonna sonora di Justice per <em>GTA VI</em>, quella di Oklou e ROB per il film <em>In Waves</em> e il <em>3121 Expanded Edition</em> di Prince; il 12 il live di Ariana Grande, <em>The Eternal Sunshine Tour Live</em>."
+  },
   {
    "id": "2026-11-29-club-pop",
    "data": "2026-11-29",
@@ -81,6 +87,206 @@
   }
  ],
  "uscite": [
+  {
+   "id": "20261120-justice-michael-mcdonald",
+   "data": "2026-11-20",
+   "artista": "Justice & Michael McDonald",
+   "titolo": "Starting From Zero",
+   "tipo": "singolo",
+   "genere": "Synth-pop / yacht rock",
+   "provenienza": "Francia · USA",
+   "label": "Ed Banger / Because Music",
+   "fonte": "MusicRadar · Stereogum (5 Best Songs of the Week, 4 dic) · Apple Music",
+   "crediti": "<strong>Scritto da</strong> Gaspard Augé e Xavier de Rosnay (Justice) con Michael McDonald e suo figlio Dylan · McDonald suona anche le tastiere · registrato a Los Angeles, partendo da «una demo molto acerba» (MusicRadar) · <strong>Brano da cui partire:</strong> è lui",
+   "perche": "Il brano dei titoli di testa di <em>GTA VI</em>, lo stesso gioco per cui è nato «Kamikazi» di D'Angelo (giro scorso), e il numero uno della settimana per Stereogum. Justice sono la bloghouse di Ed Banger, una delle radici del club pop che hai in bussola: qui portano la voce di Michael McDonald dentro un pop anni '80 di synth e tastiere. <strong>Da portarti in studio:</strong> tutto poggia su una progressione di <strong>Yamaha CP-70</strong>, il pianoforte elettrico a corde, e MusicRadar ci sente «Turn It On Again» dei Genesis, senza i tempi dispari. E la voce: «Arriva, canta, se ne va, ed è perfetta. È un uomo da una take» (de Rosnay). L'11 dicembre esce tutta la colonna sonora di Justice per il gioco.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "elettronica",
+    "pop"
+   ],
+   "giro": "2026-12-06-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/e6/22/4ee622ad-b308-0d49-fba7-6fb6c0d938de/5056556191209_cover.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/starting-from-zero-feat-michael-mcdonald-from-gtavi/6833093041",
+   "artistaUrl": "https://music.apple.com/it/artist/justice/145072812"
+  },
+  {
+   "id": "20261204-slayyyter",
+   "data": "2026-12-04",
+   "artista": "Slayyyter",
+   "titolo": "wor$t man in america",
+   "tipo": "album",
+   "genere": "Club pop / synth-pop",
+   "provenienza": "USA (St. Louis)",
+   "label": "RECORDS / Columbia",
+   "fonte": "NPR New Music Friday 4 dic · The FADER · The Skinny · That Love Podcast",
+   "crediti": "<strong>Produzione:</strong> Austin Corona e Wyatt Bernard, la squadra di <em>WOR$T GIRL IN AMERICA</em> (That Love Podcast); «brand new chanel$» registrata a Los Angeles nello studio di Bernard · 9 brani, 32 minuti · su Apple Music è uscito insieme al disco di marzo, in un'edizione unica da 23 brani: questi sono i primi nove · <strong>Brano da cui partire:</strong> «brand new chanel$», per The FADER «non solo la canzone pop più orecchiabile dell'anno»",
+   "perche": "<strong>Zona club pop.</strong> Il disco «fratello» annunciato nel giro scorso, tra le cinque scelte di NPR per il 4 dicembre; intanto Stereogum ha messo <em>WOR$T GIRL IN AMERICA</em> al numero 2 dei dischi del 2026. Più corto e più intimo del primo («un disco un po' più timido e introspettivo», The Skinny, 4 su 5), con la voce più in primo piano. <strong>Da portarti in studio:</strong> «brand new chanel$» riscrive «BEAT UP CHANEL$» del disco di marzo, e «crank 2» fa lo stesso con «CRANK». Ascoltale una dopo l'altra: è una lezione su come rifare un proprio brano cambiandogli umore senza fargli perdere la faccia.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "elettronica",
+    "pop"
+   ],
+   "giro": "2026-12-06-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/31/c0/3631c09b-428c-59d9-f2a0-7b93ff0d24a2/196874787007.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/brand-new-chanel/6818244685?i=6818244687",
+   "artistaUrl": "https://music.apple.com/it/artist/slayyyter/1424342162"
+  },
+  {
+   "id": "20260306-arima-ederra",
+   "data": "2026-03-06",
+   "artista": "Arima Ederra",
+   "titolo": "A Rush To Nowhere",
+   "tipo": "album",
+   "genere": "R&B / soul",
+   "provenienza": "USA (Los Angeles)",
+   "label": "RCA",
+   "fonte": "Stereogum (50 migliori album del 2026, n. 31) · Wikipedia · Antimusic",
+   "crediti": "<strong>Produzione:</strong> Teo Halm produttore esecutivo (SZA, Rosalía, Omar Apollo), con Caleb Laven, Solomonophonic e Rahm Silverglade · scritto in circa due anni, tra Lake Arrowhead in California e L'Avana · <strong>Brano da cui partire:</strong> «Took The Long Way Home», meno di due minuti, il pezzo che Stereogum mette in evidenza · <strong>Dal vivo:</strong> «You're My» su COLORS (maggio) e un film in cui suona tutto il disco con la band alla Union Station di Los Angeles, Teo Halm compreso",
+   "perche": "<strong>Recupero dalle liste dell'anno.</strong> Uscito a marzo e mai entrato in RADAR, ora è tra i 50 dischi del 2026 di Stereogum, che all'uscita lo aveva chiamato «essenziale». Voce soul leggera e calda («delicata, dolce, ariosa», Earmilk) su un suono che Stereogum lega a «un urgente sentimentalismo rock anni '80, alla Dijon e Mk.gee». Sta tra il soul intimo alla Charlotte Day Wilson e il pop cantato. E c'è il lato live per il tuo focus: lo stesso disco riportato alla band, nel film di Union Station e nella session di COLORS.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "rnb"
+   ],
+   "giro": "2026-12-06-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/88/f7/2788f74a-ce46-091a-42ca-9908e79decea/196873679044.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/a-rush-to-nowhere/1869127443",
+   "artistaUrl": "https://music.apple.com/it/artist/arima-ederra/689907169"
+  },
+  {
+   "id": "20260724-nick-hakim",
+   "data": "2026-07-24",
+   "artista": "Nick Hakim",
+   "titolo": "I Can See",
+   "tipo": "album",
+   "genere": "Soul / psych-soul",
+   "provenienza": "USA",
+   "label": "Earseed Records / Stem",
+   "fonte": "Stereogum (Album of the Week; 50 migliori brani del 2026, n. 18) · Far Out",
+   "crediti": "<strong>Produzione:</strong> Nick Hakim e Andrew Sarlo (Far Out) · circa cinque anni di lavoro · lo senti anche nei cori di «Kamikazi» di D'Angelo (giro scorso) e in «Don't Stop The Music» di Meshell Ndegeocello e Robert Glasper (Blue Note, ottobre) · <strong>Brano da cui partire:</strong> «The Reason», il pezzo forte per Far Out, con le armonie vocali stratificate in primo piano; poi «Real Here Now»",
+   "perche": "<strong>Recupero dalle liste dell'anno.</strong> Album of the Week di Stereogum a luglio, e «Real Here Now» è al numero 18 dei loro brani del 2026. «In teoria Nick Hakim fa musica soul, ma è più come visitare una musica degli spiriti» (Stereogum): canzoni lente e intime, quasi tutte sopra i quattro minuti. <strong>Da portarti in studio:</strong> il sound design, così curato che per Stereogum «diventa uno strumento a sé». Da sentire in cuffia, seguendo cosa succede intorno alla voce.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "rnb"
+   ],
+   "giro": "2026-12-06-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/a5/26/84a52619-adef-eca3-2813-15f9868c1ebf/193436466783_NickHakimICanSeeFINALCover.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/i-can-see/6769136946",
+   "artistaUrl": "https://music.apple.com/it/artist/nick-hakim/556997946"
+  },
+  {
+   "id": "20260515-kevin-morby",
+   "data": "2026-05-15",
+   "artista": "Kevin Morby",
+   "titolo": "Little Wide Open",
+   "tipo": "album",
+   "genere": "Cantautorato / indie folk",
+   "provenienza": "USA",
+   "label": "Dead Oceans",
+   "fonte": "Stereogum (50 migliori album del 2026, n. 12) · JamBase · The Line of Best Fit",
+   "crediti": "<strong>Produzione:</strong> Aaron Dessner, che suona anche diversi strumenti · registrato nel 2025 a Long Pond, il suo studio nella valle dell'Hudson · tra gli ospiti Justin Vernon (Bon Iver), Katie Gavin (MUNA), Lucinda Williams, Meg Duffy (Hand Habits) e Amelia Meath (Sylvan Esso) · <strong>Brano da cui partire:</strong> «Javelin», il primo singolo: il coro è di Amelia Meath, costruito sovrapponendo più tracce della sua voce",
+   "perche": "<strong>Recupero per Aaron Dessner.</strong> Il disco che Dessner ha prodotto quest'anno per Kevin Morby, ora al numero 12 dei dischi del 2026 di Stereogum. Morby lo chiama «il disco più personale e vulnerabile che abbia mai fatto». <strong>Da portarti in studio:</strong> la sottrazione. Secondo Morby, Dessner «ha fatto un lavoro eroico nel trattenermi dal buttare troppi trucchi sui brani», e ha lasciato le storie «un po' nude» (The Line of Best Fit). È la stessa mano che senti in Gracie Abrams, su canzoni più folk e più da strada.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "indie"
+   ],
+   "giro": "2026-12-06-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/ed/a5/d9eda5bd-06a0-af77-9f9e-74bda5ee061d/61710.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/javelin/1870715298?i=1870715301",
+   "artistaUrl": "https://music.apple.com/it/artist/kevin-morby/708517315"
+  },
+  {
+   "id": "20261204-yeule",
+   "data": "2026-12-04",
+   "artista": "yeule",
+   "titolo": "a+e",
+   "tipo": "ep",
+   "genere": "Club pop / synth-pop",
+   "provenienza": "Singapore",
+   "label": "Warner Records",
+   "fonte": "NPR New Music Friday 4 dic · Stereogum",
+   "crediti": "<strong>Produzione:</strong> «Hystérique» con Devin Workman e Chris Greatti; «Lovepill» con Deaton Chris Anthony, Devin Workman e Frank Dukes (Stereogum) · 5 brani · <strong>Brano da cui partire:</strong> «Lovepill», «una strana nuova evoluzione dell'electroclash» (Stereogum)",
+   "perche": "<strong>Zona club pop.</strong> Tra le cinque scelte di NPR per il 4 dicembre: un EP che yeule descrive come «una storia d'amore cyborg post-apocalittica». Dopo quattro dischi tra Bayonet e Ninja Tune, il primo su una major porta il suono «più vicino al pop vero e proprio» (Stereogum): «Hystérique» è un synth-pop distorto ma romantico, «Lovepill» un dance-pop impassibile. <strong>Da portarti in studio:</strong> la voce, trattata in modo diverso a ogni brano. Confronta «Hystérique» e «Lovepill»: stessa artista, squadre di produzione diverse.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "elettronica",
+    "pop"
+   ],
+   "giro": "2026-12-06-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/83/8f/b2/838fb24f-9320-7bbf-74bd-ca521bc05e19/093624815280.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/lovepill/6828676997?i=6828677010",
+   "artistaUrl": "https://music.apple.com/it/artist/yeule/1145023145"
+  },
+  {
+   "id": "20261204-sweet-relief-bill-withers",
+   "data": "2026-12-04",
+   "artista": "Sweet Relief (artisti vari)",
+   "titolo": "Who Is He And What Is He To You? (A Sweet Relief Tribute To Bill Withers)",
+   "tipo": "album",
+   "genere": "Soul / blues",
+   "provenienza": "USA",
+   "label": "Flatiron Recordings",
+   "fonte": "The Music Universe · Twittering Machines · Apple Music",
+   "crediti": "<strong>Produzione:</strong> Sheldon Gomberg (The Music Universe) · 20 brani di Bill Withers, cantati tra gli altri da Lady Blackbird, Ben Harper, Rickie Lee Jones, Ruthie Foster, Marilyn McCoo & Billy Davis Jr. e il chitarrista Eric Gales · <strong>Brano da cui partire:</strong> «Use Me» di Lady Blackbird; poi «Kissing My Love» di Eric Gales",
+   "perche": "Un disco di beneficenza per il Sweet Relief Musicians Fund, che aiuta i musicisti con le spese mediche: uscito in vinile per il Record Store Day del Black Friday, ora anche in streaming. Bill Withers è scrittura soul al suo grado più essenziale: pochi accordi, un groove, una voce. Qui le stesse canzoni passano per voci e band molto diverse. <strong>Da studiare:</strong> «Use Me» e «Kissing My Love» sono due groove di <em>Still Bill</em> (1972). Ascolta come ognuno li riarrangia e cosa tiene dell'originale.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "rnb"
+   ],
+   "giro": "2026-12-06-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/73/77/c17377b8-e89d-6c6b-1974-2aad492539a8/810137045276_cover.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/use-me/6829799966?i=6829799970"
+  },
+  {
+   "id": "20261204-colapesce",
+   "data": "2026-12-04",
+   "artista": "Colapesce",
+   "titolo": "Musica per alberghi",
+   "tipo": "album",
+   "genere": "Strumentale",
+   "provenienza": "Italia (Sicilia)",
+   "label": "42 Records / Sony",
+   "fonte": "Rolling Stone Italia (dischi di dicembre) · Rockol",
+   "crediti": "<strong>Produzione:</strong> Lorenzo Urciullo (Colapesce) e Mario Conte, che lo hanno anche suonato · Dana Colley, il sassofonista dei Morphine, in due brani · mastering di Bob Weston · 8 brani · <strong>Brano da cui partire:</strong> «Check-in», l'apertura: il disco va in ordine, dall'arrivo alla partenza",
+   "perche": "<strong>Italia.</strong> Un disco tutto strumentale, la colonna sonora immaginaria di una notte in albergo «dal check-in al check-out» (Rolling Stone Italia): nasce dalla voglia di «prendersi una vacanza dalla forma canzone». I titoli sono già un film: «Servizio in camera», «Zapping», «Frigobar deserto», «La notte che rimasi sveglio a fissare la spia rossa». Da sentire come lavoro di produzione e di arrangiamento, senza una voce a tenere tutto insieme. Il filo con la chicca qui sotto è il sax di Dana Colley.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "italia"
+   ],
+   "giro": "2026-12-06-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/27/ad/8c/27ad8c8c-782a-2143-6910-88dd88d2c073/196875022022.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/musica-per-alberghi/6838805433",
+   "artistaUrl": "https://music.apple.com/it/artist/colapesce/495222479"
+  },
+  {
+   "id": "20261204-morphine",
+   "data": "2026-12-04",
+   "artista": "Morphine",
+   "titolo": "Cocoon",
+   "tipo": "album",
+   "genere": "Low rock / blues notturno",
+   "provenienza": "USA (Boston)",
+   "label": "Partisan Records",
+   "fonte": "NPR New Music Friday 4 dic · Boston Globe · That Love Podcast",
+   "crediti": "<strong>Produzione:</strong> Paul Q. Kolderie e Sean Slade · registrato tra la fine del 1998 e il 1999 nello studio di casa di Mark Sandman a Cambridge, poi lasciato da parte · oggi ripreso dai nastri originali e remixato, con parti di sax di Dana Colley aggiunte dopo · 8 brani · <strong>Brano da cui partire:</strong> «Cocoon», la title track uscita a settembre",
+   "perche": "<strong>Chicca, per i bassi.</strong> Tra le cinque scelte di NPR per il 4 dicembre: il disco perduto dei Morphine, sessioni abbandonate sulla strada verso <em>The Night</em>, prima della morte di Mark Sandman nel 1999. Un trio senza chitarre: sax baritono, batteria e il basso a due corde di Sandman suonato con lo slide, che fa insieme da basso, da chitarra e da groove. <strong>Da portarti in studio:</strong> quanto spazio lascia una formazione di tre strumenti, e come un basso può reggere da solo un intero arrangiamento.",
+   "top": false,
+   "chicca": true,
+   "tags": [
+    "indie"
+   ],
+   "giro": "2026-12-06-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/67/0d/e6/670de61e-d45c-4265-2479-8a4eadaa03ad/0720841306702_Cover.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/cocoon/6793997982",
+   "artistaUrl": "https://music.apple.com/it/artist/morphine/3444725"
+  },
   {
    "id": "20261123-dangelo-slingbaum",
    "data": "2026-11-23",
