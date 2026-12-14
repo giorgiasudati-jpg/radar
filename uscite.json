@@ -1,6 +1,12 @@
 {
- "aggiornato": "2026-12-06",
+ "aggiornato": "2026-12-14",
  "giri": [
+  {
+   "id": "2026-12-14-meta-dicembre",
+   "data": "2026-12-14",
+   "titolo": "Metà dicembre: tre live da studiare e i dischi che erano sfuggiti",
+   "nota": "Tre live nuovi (Remi Wolf, Olivia Dean, Troye Sivan), un singolo nuovo di Vulfpeck, due del 4 dicembre (Lianne La Havas, Daniele Luppi con Clairo), la colonna sonora di Oklou e tre dischi del 2026 che non erano mai entrati in RADAR: il nuovo di Nao, gli inediti di Stevie Wonder e Dawuna. Per ogni disco c'è un brano da cui partire. Se ne ascolti solo tre: <strong>Remi Wolf</strong>, <strong>Nao</strong>, <strong>Olivia Dean</strong>.<br>Anche: Kehlani, <em>Live from Blue Note LA</em> (11/12); il Tiny Desk di Erykah Badu con The Alchemist (7/12); la colonna sonora completa di Justice per <em>GTA VI</em> (11/12, con «Checked Out» insieme a Boys Noize).<br>In arrivo: il 24 dicembre il film del <em>LUX Tour</em> di Rosalía (Prime Video e Amazon Music); a gennaio, al Sundance, la prima colonna sonora di Shygirl (<em>Peaches</em>); a febbraio il disco di coppia di Alicia Keys e Swizz Beatz, <em>Lovers Rose</em>."
+  },
   {
    "id": "2026-12-06-dicembre",
    "data": "2026-12-06",
@@ -87,6 +93,229 @@
   }
  ],
  "uscite": [
+  {
+   "id": "20261214-remi-wolf",
+   "data": "2026-12-14",
+   "artista": "Remi Wolf",
+   "titolo": "Apple Music Sessions",
+   "tipo": "live",
+   "genere": "Funk-pop dal vivo in studio",
+   "provenienza": "USA (Los Angeles)",
+   "label": "Island Records",
+   "fonte": "Apple Music (uscito oggi)",
+   "crediti": "Due brani di <em>Mud</em> suonati dal vivo per Apple Music Sessions, «Twiggy» e «Covered In Mud», più il video di «Twiggy» · i musicisti non sono ancora nei crediti online · <strong>Brano da cui partire:</strong> «Covered In Mud», il brano che Remi Wolf considera la tesi di tutto il disco",
+   "perche": "<strong>La tua preferita dell'anno, dal vivo.</strong> <em>Mud</em> è in Hall of Fame per i bassi e le chitarre: qui senti come quei due brani reggono suonati da una band in studio, senza la produzione del disco. «Twiggy» l'aveva portata dal vivo per la prima volta a luglio, al Newport Folk Festival, con Hayley Williams. <strong>Da studiare:</strong> metti la versione in studio e quella della session una dopo l'altra e guarda cosa cambia nel basso e nelle chitarre.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "rnb",
+    "pop"
+   ],
+   "giro": "2026-12-14-meta-dicembre",
+   "apple": "https://music.apple.com/it/album/covered-in-mud-apple-music-sessions/6845749443?i=6845749717",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/c4/3c/2bc43c59-57bf-5fc1-1e3f-b3f25dc842a1/26UM1IM57592.rgb.jpg/100x100bb.jpg",
+   "artistaUrl": "https://music.apple.com/it/artist/remi-wolf/1223869670"
+  },
+  {
+   "id": "20261210-olivia-dean-tiny-desk",
+   "data": "2026-12-10",
+   "artista": "Olivia Dean",
+   "titolo": "Tiny Desk Concert",
+   "tipo": "live",
+   "genere": "Soul pop dal vivo",
+   "provenienza": "UK (Londra)",
+   "label": "NPR",
+   "fonte": "NPR Tiny Desk, 10 dic · SoulBounce · JamBase",
+   "crediti": "<strong>Scaletta:</strong> «Lady Lady», «Man I Need», «So Easy (To Fall in Love)», «Slowly» (da sola al piano), «A Couple Minutes» · <strong>Band:</strong> Finn Zeferino-Birchall (basso e direzione musicale), Daniel Rogerson (chitarra), Deschanel Gordon (piano), Joel Waters (batteria), Ruben Fox (sax), Trunino Lowe (tromba), Rashaan Salaam (trombone), Alita Moses e Abena (cori) · <strong>Da cui partire:</strong> «Lady Lady», con fiati e piano",
+   "perche": "<strong>Un riferimento di JOSS al suo primo Tiny Desk.</strong> Per NPR è «il set più magnetico suonato quest'anno» nei suoi uffici. Dieci persone attorno alla scrivania, con tre fiati e due coriste: il suono del disco <em>The Art of Loving</em> rifatto con una band, quasi da studio. A metà, «Slowly» (dall'EP <em>Growth</em> del 2021) è solo piano e voce. <strong>Da studiare:</strong> il direttore musicale è il bassista. Guarda come tre fiati e due coriste riempiono l'arrangiamento senza coprire la voce.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "rnb",
+    "pop"
+   ],
+   "giro": "2026-12-14-meta-dicembre",
+   "artistaUrl": "https://music.apple.com/it/artist/olivia-dean/1487253329"
+  },
+  {
+   "id": "20261016-nao-autumn",
+   "data": "2026-10-16",
+   "artista": "Nao",
+   "titolo": "Autumn",
+   "tipo": "album",
+   "genere": "Soul jazz / jazz fusion",
+   "provenienza": "UK (Londra)",
+   "label": "Little Tokyo Recordings",
+   "fonte": "Clash (track by track) · VRT · Apple Music",
+   "crediti": "<strong>Produzione:</strong> Dave Okumu · 10 brani · il primo di quattro dischi dedicati alle stagioni, <em>A Soulful Suite</em>, ognuno su un linguaggio musicale diverso · il primo da indipendente, dopo quattro album con RCA · <strong>Brano da cui partire:</strong> «Eugene», una dedica a D'Angelo (il suo nome intero era Michael Eugene Archer). Poi «Living Room»",
+   "perche": "<strong>Recupero: non era mai entrato in RADAR.</strong> È il disco nuovo di Nao, che hai tra le preferite con <em>Jupiter</em>. Torna al jazz, che ha studiato per quattro anni al conservatorio: brani tra jazz classico e jazz fusion, melodica e groove sincopati (Clash). Non è jazz da ascolto per specialisti: è soul con le armonie del jazz, cantato. «Eugene» sta bene accanto a «Kamikazi» di D'Angelo, che hai ascoltato da poco. Per lei l'autunno è il tempo per lasciare andare, e il jazz è lasciare andare: improvvisare.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "rnb",
+    "jazz"
+   ],
+   "giro": "2026-12-14-meta-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/02/d0/3302d007-3188-19f0-d6e2-383c6b9460f3/cover.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/eugene/6810303475?i=6810303884",
+   "artistaUrl": "https://music.apple.com/it/artist/nao/935698752"
+  },
+  {
+   "id": "20260928-stevie-wonder",
+   "data": "2026-09-28",
+   "artista": "Stevie Wonder",
+   "titolo": "Songs In The Key Of Life: The EP",
+   "tipo": "ep",
+   "genere": "Soul / funk",
+   "provenienza": "USA",
+   "label": "Motown",
+   "fonte": "NPR (50 migliori brani del 2026, n. 19) · Pitchfork · Stereogum · Fresh Air",
+   "crediti": "Quattro inediti delle sessioni di <em>Songs In The Key Of Life</em> (1976), scelti da Wonder e mixati da John Fischbach e Gary Olazabal, i tecnici del disco originale · suonati con i Wonderlove, tra cui Michael Sembello e Greg Phillinganes; ai cori Thelma Houston e Deniece Williams · <strong>Brano da cui partire:</strong> «I'm Into Livin'». Poi «It's Easier»",
+   "perche": "<strong>Recupero dalle liste di fine anno.</strong> Uscito il giorno esatto dei 50 anni del disco: quattro brani rimasti nel cassetto, e per Stereogum «non suonano come scarti, sembrano esistere da sempre». Per NPR «I'm Into Livin'» è tra i 50 brani del 2026, così funky che «gli avanzi di Stevie colano più sugo della discografia intera di molti». Per Ken Tucker (Fresh Air) «It's Easier» potrebbe essere una hit oggi. «I Can See the Sun in Late December» l'aveva già incisa Roberta Flack nel 1975. Il tour in cui suona tutto il disco chiude il 19 dicembre a Los Angeles.",
+   "top": true,
+   "chicca": false,
+   "tags": [
+    "rnb"
+   ],
+   "giro": "2026-12-14-meta-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/7d/a9/077da942-121e-a649-2f28-59b7eadd7b31/26UM1IM23631.rgb.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/im-into-livin/6816198227?i=6816198241",
+   "artistaUrl": "https://music.apple.com/it/artist/stevie-wonder/46726"
+  },
+  {
+   "id": "20261120-troye-sivan-live",
+   "data": "2026-11-20",
+   "artista": "Troye Sivan",
+   "titolo": "Apple Music Live",
+   "tipo": "live",
+   "genere": "Pop dal vivo",
+   "provenienza": "Australia",
+   "label": "Interscope",
+   "fonte": "Apple Music · Seatunique · Dazed",
+   "crediti": "8 brani dal vivo, quasi tutti da <em>She's the Best</em> (9 ottobre), più le versioni in studio · probabilmente il concerto del 13 ottobre all'Apple Music Hall nella Battersea Power Station di Londra, 600 posti, il primo dell'era nuova: la scaletta coincide, ma Apple non lo scrive · <strong>Brano da cui partire:</strong> «One Of Your Girls», da <em>Something to Give Each Other</em> (2023): la conosci già, quindi senti subito cosa cambia dal vivo",
+   "perche": "<strong>Non era in RADAR.</strong> Il primo concerto di <em>She's the Best</em>, con molti brani suonati dal vivo per la prima volta, in una sala piccola con il pubblico a un passo. Per il focus sugli arrangiamenti live: un pop costruito sulla produzione da club che passa a una band, da «FF» (sette minuti e mezzo) a «Love So Big It Hurts».",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "pop"
+   ],
+   "giro": "2026-12-14-meta-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/8c/4f/9d8c4f37-4519-3256-e7f7-d273f683ed8c/26UM1IM47983.rgb.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/one-of-your-girls-apple-music-live/6837567866?i=6837567876",
+   "artistaUrl": "https://music.apple.com/it/artist/troye-sivan/396295677"
+  },
+  {
+   "id": "20261204-lianne-la-havas",
+   "data": "2026-12-04",
+   "artista": "Lianne La Havas",
+   "titolo": "At Last I Am Free",
+   "tipo": "singolo",
+   "genere": "Soul / R&B con chitarre",
+   "provenienza": "UK (Londra)",
+   "label": "Verve Records",
+   "fonte": "SoulBounce · Artistrack · Clash",
+   "crediti": "<strong>Produzione:</strong> Lianne La Havas e Miles James · Lianne voce e chitarra, Alexis Nunez batteria, Alex Bonfanti basso · cover di Chic (Nile Rodgers e Bernard Edwards, <em>C'est Chic</em>, 1978) · <strong>Brano da cui partire:</strong> è lui",
+   "perche": "Una chitarrista che canta soul, e lo produce lei. Prende una ballata di Chic e la rifà da capo: via piano e archi, dentro chitarra e batteria, tre minuti più corta, e la voce trattata con eco, distorsione e cambi di intonazione. Arriva dopo quattro serate sold out al Blue Note di Londra; forse anticipa un disco nuovo. <strong>Da portarti in studio:</strong> ascolta prima l'originale di Chic, poi questa. Stessa canzone, arrangiamento e trattamento della voce opposti.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "rnb"
+   ],
+   "giro": "2026-12-14-meta-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/9d/06/3a9d0688-8b11-a29d-26b5-8afe7f8add84/26UM1IM46422.rgb.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/at-last-i-am-free-single/6834466127",
+   "artistaUrl": "https://music.apple.com/it/artist/lianne-la-havas/469983553"
+  },
+  {
+   "id": "20261210-vulfpeck",
+   "data": "2026-12-10",
+   "artista": "Vulfpeck",
+   "titolo": "The Purdie Reggae",
+   "tipo": "singolo",
+   "genere": "Funk / groove strumentale",
+   "provenienza": "USA",
+   "label": "Vulf Records",
+   "fonte": "Apple Music (nessuna recensione ancora) · JamBase",
+   "crediti": "Singolo di quasi 5 minuti, uscito senza annunci · chi suona e chi ha prodotto non è ancora scritto da nessuna parte · <strong>Brano da cui partire:</strong> è lui",
+   "perche": "Un brano nuovo di Vulfpeck, che segui anche nei videocorsi. Il titolo rende omaggio a Bernard Purdie, il batterista del «Purdie shuffle»: le terzine sopra un backbeat a metà tempo. Purdie suona spesso con loro, dal Brooklyn Bowl al Madison Square Garden. Che ci sia anche lui qui <strong>non è verificato</strong>. <strong>Da studiare:</strong> come un gruppo tutto groove porta un'idea ritmica dentro il reggae.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "rnb"
+   ],
+   "giro": "2026-12-14-meta-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/be/5b/21/be5b219e-4287-32af-0451-6df57ddad92c/artwork.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/the-purdie-reggae-single/6844685457",
+   "artistaUrl": "https://music.apple.com/it/artist/vulfpeck/449917675"
+  },
+  {
+   "id": "20261211-oklou-rob",
+   "data": "2026-12-11",
+   "artista": "Oklou & Rob",
+   "titolo": "In Waves (Original Soundtrack)",
+   "tipo": "album",
+   "genere": "Elettronica / pop orchestrale",
+   "provenienza": "Francia",
+   "label": "True Panther / Because Music",
+   "fonte": "Pitchfork (6 dischi della settimana, 11 dic) · Stereogum · Clash · Official Charts",
+   "crediti": "Musica di Oklou (Marylou Mayniel) e Rob (Robin Coudert, già collaboratore dei Phoenix) · 23 brani · per il film d'animazione di Phuong Mai Nguyen tratto dal fumetto di AJ Dungo, su Netflix dall'11 dicembre · <strong>Brano da cui partire:</strong> «the swirl ahead»",
+   "perche": "<strong>Zona club pop.</strong> Oklou è in bussola, e <em>choke enough</em> è stato uno dei dischi più influenti dell'anno scorso. Questa è la sua prima colonna sonora: per Pitchfork le sue fantasie lente diventano qualcosa di «prezioso e acquatico», e Rob ci aggiunge l'orchestra. <strong>Da portarti in studio:</strong> in «the swirl ahead» synth e voci processate crescono piano finché entra l'orchestra (Stereogum). È un modo di far stare insieme il pop elettronico e la scrittura per archi. True Panther è anche l'etichetta di Frost Children.",
+   "top": false,
+   "chicca": false,
+   "tags": [
+    "elettronica",
+    "pop"
+   ],
+   "giro": "2026-12-14-meta-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/62/f6/cd/62f6cddb-14b8-c790-e04f-c1a86be67d91/5056556179559_cover.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/the-swirl-ahead/6818546489?i=6818546575",
+   "artistaUrl": "https://music.apple.com/it/artist/oklou/1156489245"
+  },
+  {
+   "id": "20261204-daniele-luppi-clairo",
+   "data": "2026-12-04",
+   "artista": "Daniele Luppi feat. Clairo",
+   "titolo": "ASH (A Secular Heartbreak)",
+   "tipo": "singolo",
+   "genere": "Pop da colonna sonora anni '70",
+   "provenienza": "Italia · USA",
+   "label": "Verve Records / slowplay",
+   "fonte": "Stereogum (5 migliori brani della settimana, n. 2, 11 dic) · uDiscover",
+   "crediti": "Nato in Italia qualche anno fa, prima del disco <em>Charm</em> di Clairo · brano bonus di <em>Wilma</em> (9 ottobre), il disco di Luppi costruito su registrazioni d'archivio di turnisti italiani dagli anni '60 agli '80, con le voci di Michael Kiwanuka e Orion Sun · <strong>Brano da cui partire:</strong> è lui. Poi «To Some Degree», con Kiwanuka",
+   "perche": "<strong>Chicca.</strong> Luppi è un compositore italiano tra colonne sonore e pop, e ha lavorato con Danger Mouse e Karen O. Il suo <em>Wilma</em> rende omaggio alle musiche da film italiane degli anni '70: è uscito a ottobre e non era entrato in RADAR, anche se mezzo disco è cantato da Michael Kiwanuka, che hai in bussola. Qui la voce di Clairo sta su un organo e su un assolo di chitarra che sale piano e, appena arriva al culmine, sfuma. <strong>Da portarti in studio:</strong> la library music italiana usata come materiale di partenza. E le voci finali di <em>Wilma</em>, che Luppi ha voluto senza effetti.",
+   "top": false,
+   "chicca": true,
+   "tags": [
+    "pop",
+    "indie"
+   ],
+   "giro": "2026-12-14-meta-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/eb/15/9a/eb159a19-6183-2c6d-c725-dd6884a5e8cc/26UM1IM48447.rgb.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/ash-a-secular-heartbreak-feat-clairo-single/6836096564",
+   "artistaUrl": "https://music.apple.com/it/artist/daniele-luppi/5559337"
+  },
+  {
+   "id": "20261106-dawuna",
+   "data": "2026-11-06",
+   "artista": "Dawuna",
+   "titolo": "Love's Arp",
+   "tipo": "album",
+   "genere": "Soul / R&B sperimentale",
+   "provenienza": "USA (Baltimora) · Uganda",
+   "label": "True Panther",
+   "fonte": "NPR (50 migliori brani del 2026, n. 36) · Clash · True Panther",
+   "crediti": "Scritto e prodotto da Dawuna (Ian Mugerwa) a casa sua, a Baltimora · rifinito con Joe Williams (Motion Graphics) nel suo studio di Greenpoint, mastering di Heba Kadry · <strong>Brano da cui partire:</strong> «Be Careful II»",
+   "perche": "<strong>Chicca, per il revival Soulquarians che hai in bussola.</strong> Per NPR Dawuna appartiene a una stirpe sempre più rara, che va da D'Angelo e Prince fino a Sly Stone. Già il suo disco del 2021 era costruito sui cori sovraincisi inventati da D'Angelo con Russell Elevado (Clash). Qui le canzoni d'amore si mescolano ai ritmi dei Banyole, il suo popolo nell'Uganda orientale, registrati e studiati con gli anziani. <strong>Da portarti in studio:</strong> le armonie vocali a strati e le batterie sovrapposte una sull'altra.",
+   "top": false,
+   "chicca": true,
+   "tags": [
+    "rnb"
+   ],
+   "giro": "2026-12-14-meta-dicembre",
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/b0/30/69b030c3-e317-220c-a418-4f36ec5d68c6/823375309383_Cover.jpg/100x100bb.jpg",
+   "apple": "https://music.apple.com/it/album/be-careful-ii/6790982852?i=6790982868",
+   "artistaUrl": "https://music.apple.com/it/artist/dawuna/1584689539"
+  },
   {
    "id": "20261120-justice-michael-mcdonald",
    "data": "2026-11-20",
